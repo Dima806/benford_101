@@ -1,0 +1,26 @@
+{
+  "genuine ledger": {
+    "orders_of_magnitude": 9.107299974328232,
+    "applicable": true
+  },
+  "assigned IDs (6-digit)": {
+    "orders_of_magnitude": 0.0211851629123192,
+    "applicable": false
+  },
+  "zip codes": {
+    "orders_of_magnitude": 0.9992708663272474,
+    "applicable": false
+  },
+  "ratings (1 to 5)": {
+    "orders_of_magnitude": 0.6989700043360189,
+    "applicable": false
+  },
+  "adult ages": {
+    "orders_of_magnitude": 0.698970004336019,
+    "applicable": false
+  },
+  "few magnitudes": {
+    "orders_of_magnitude": 0.3675702381324746,
+    "applicable": false
+  }
+}

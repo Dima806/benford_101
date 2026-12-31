@@ -1,0 +1,13 @@
+{
+  "checklist": [
+    "check applicability first (spans magnitudes, not assigned, not bounded)",
+    "prefer the first-two-digits test and the MAD conformity bands",
+    "a departure is a screen to investigate, never proof of fraud",
+    "follow a flag with a real investigation, not an accusation"
+  ],
+  "round_number_excess_over_flag": {
+    "first_digit": 0.1753105279007217,
+    "first_two": 2.2970107549136607,
+    "second_digit": 3.7900677456075407
+  }
+}

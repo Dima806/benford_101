@@ -1,0 +1,43 @@
+{
+  "zip codes": {
+    "applicable": false,
+    "orders_of_magnitude": 0.9992708663272474,
+    "mad": 0.05699110918399164,
+    "conformity": "nonconforming",
+    "reasons": [
+      "spans only 1.00 orders of magnitude (need >= 3.0)",
+      "magnitude barely varies (order spread 0.000); looks assigned or fixed-width"
+    ]
+  },
+  "ratings (1 to 5)": {
+    "applicable": false,
+    "orders_of_magnitude": 0.6989700043360189,
+    "mad": 0.07250638784007502,
+    "conformity": "nonconforming",
+    "reasons": [
+      "spans only 0.70 orders of magnitude (need >= 3.0)",
+      "only 5 distinct leading digits occur (need >= 7)",
+      "magnitude barely varies (order spread 0.000); looks assigned or fixed-width"
+    ]
+  },
+  "adult ages": {
+    "applicable": false,
+    "orders_of_magnitude": 0.698970004336019,
+    "mad": 0.07557305450674169,
+    "conformity": "nonconforming",
+    "reasons": [
+      "spans only 0.70 orders of magnitude (need >= 3.0)",
+      "magnitude barely varies (order spread 0.000); looks assigned or fixed-width"
+    ]
+  },
+  "few magnitudes": {
+    "applicable": false,
+    "orders_of_magnitude": 0.3675702381324746,
+    "mad": 0.1060269454932583,
+    "conformity": "nonconforming",
+    "reasons": [
+      "spans only 0.37 orders of magnitude (need >= 3.0)",
+      "only 5 distinct leading digits occur (need >= 7)"
+    ]
+  }
+}

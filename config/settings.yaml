@@ -1,0 +1,31 @@
+# benford_101 tunables. Everything reproducible is seeded from here.
+seed: 20240501
+
+# Genuine, scale-spanning quantities that DO follow Benford.
+genuine:
+  n: 10000
+  n_factors: 12       # factors multiplied together in the multiplicative ledger
+  decades: 6          # orders of magnitude the log-uniform generator spans
+
+# Planted fabrication: honest baseline plus invented / tampered rows with a known label.
+fabrication:
+  n_genuine: 3000
+  n_fabricated: 2000
+  pattern: uniform_digits   # uniform_digits | threshold | rounded
+  threshold: 1000.0
+
+# Preconditions. Violate any one and a Benford departure means nothing about honesty.
+applicability:
+  min_orders_of_magnitude: 3.0
+  min_distinct_leading_digits: 7
+  min_order_spread: 0.15      # std of per-value order-of-magnitude; near 0 => assigned/fixed-width
+
+# Departure diagnostics.
+diagnostics:
+  alpha: 0.05
+
+# The two-sided arena.
+arena:
+  n_trials: 150
+  block_size: 4000
+  fabricated_fraction: 0.35

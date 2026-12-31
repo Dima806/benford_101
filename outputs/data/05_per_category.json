@@ -1,0 +1,22 @@
+{
+  "zip codes": {
+    "ungated": 1.0,
+    "gated": 0.0
+  },
+  "ratings (1 to 5)": {
+    "ungated": 1.0,
+    "gated": 0.0
+  },
+  "adult ages": {
+    "ungated": 1.0,
+    "gated": 0.0
+  },
+  "few magnitudes": {
+    "ungated": 1.0,
+    "gated": 0.0
+  },
+  "assigned IDs": {
+    "ungated": 1.0,
+    "gated": 0.0
+  }
+}

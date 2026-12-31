@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "block_size": 4000,
+    "n_trials": 150,
+    "fabricated_fraction": 0.35,
+    "alpha": 0.05,
+    "seed": 20240501
+  },
+  "tests": {
+    "first_digit": {
+      "catch_rate": 1.0,
+      "false_positive_genuine": 0.0,
+      "false_alarm_ungated": 1.0,
+      "false_alarm_gated": 0.0
+    },
+    "first_two": {
+      "catch_rate": 0.88,
+      "false_positive_genuine": 0.0,
+      "false_alarm_ungated": 1.0,
+      "false_alarm_gated": 0.0
+    }
+  },
+  "per_category_first_two_ungated_vs_gated": {
+    "zip codes": {
+      "ungated": 1.0,
+      "gated": 0.0
+    },
+    "ratings (1 to 5)": {
+      "ungated": 1.0,
+      "gated": 0.0
+    },
+    "adult ages": {
+      "ungated": 1.0,
+      "gated": 0.0
+    },
+    "few magnitudes": {
+      "ungated": 1.0,
+      "gated": 0.0
+    },
+    "assigned IDs": {
+      "ungated": 1.0,
+      "gated": 0.0
+    }
+  }
+}
